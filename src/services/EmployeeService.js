@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "https://ems-backend-33in.onrender.com/api/employees";
+const BASE_URL = "https://ems-backend-33in.onrender.com/api/";
 
 export const getAllEmployees = () => {
     return axios.get(BASE_URL);
