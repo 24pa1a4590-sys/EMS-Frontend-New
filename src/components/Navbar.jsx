@@ -1,41 +1,45 @@
+import { Link } from "react-router-dom";
+
 function Navbar() {
     return (
         <nav
-           className="navbar navbar-expand-lg navbar-dark"
-           style={{ backgroundColor: "#2d3e70" }}
+            className="navbar navbar-expand-lg navbar-dark"
+            style={{ backgroundColor: "#2d3e70" }}
         >
             <div className="container">
 
-                <a className="navbar-brand fw-bold" 
-                href="/">
+                <Link className="navbar-brand fw-bold" to="/">
                     EMS
-                </a>
+                </Link>
 
                 <div className="navbar-nav ms-auto gap-2">
 
-                    <a className="nav-link" href="/">
+                    <Link className="nav-link" to="/">
                         Home
-                    </a>
-                    <a className="nav-link" href="/employees">
-                        Employees
-                    </a>
+                    </Link>
 
-                    <a className="nav-link" href="/about">
-                       About
-                    </a>
-                    <a className="nav-link" href="/contact">
-                      Contact
-                    </a>
-                    <button
-                       className="btn btn-light btn-sm ms-3"
-                       onClick={() => window.location.href="/login"}
-                       style={{
-                         color: "#6f42c1",
-                         fontWeight: "bold"
-                         }}
-                        >
-                       Login
-                       </button>
+                    <Link className="nav-link" to="/employees">
+                        Employees
+                    </Link>
+
+                    <Link className="nav-link" to="/about">
+                        About
+                    </Link>
+
+                    <Link className="nav-link" to="/contact">
+                        Contact
+                    </Link>
+
+                    <Link
+                        className="btn btn-light btn-sm ms-3"
+                        to="/login"
+                        style={{
+                            color: "#6f42c1",
+                            fontWeight: "bold"
+                        }}
+                    >
+                        Login
+                    </Link>
 
                 </div>
 
