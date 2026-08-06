@@ -1,43 +1,24 @@
 # Employee Management System
 
-A full-stack Employee Management System built using **React**, **Spring Boot**, and **PostgreSQL**. The application allows users to efficiently manage employee records through a clean and responsive interface.
+A full-stack Employee Management System frontend built using React and Vite. The application provides a responsive user interface for managing employee records through REST APIs.
 
 ## Tech Stack
 
 * React
 * Vite
 * Bootstrap
-* Spring Boot
-* Spring Data JPA
-* Hibernate
-* PostgreSQL
-* Maven
-
-## Features
-
-* Add Employee
-* View Employee Details
-* Update Employee
-* Delete Employee
-* Search Employees
-* Filter Employees
-* Sort Employees
-* Pagination
-* Contact Number
-* Employee Status (Active / Inactive)
+* Axios
 
 ## Live Demo
 
-**Frontend:** https://ems-frontend-new-cyan.vercel.app
+Frontend: https://ems-frontend-new-cyan.vercel.app
 
-**Backend:** https://ems-backend-33in.onrender.com
+Backend API: https://ems-backend-33in.onrender.com
 
-## GitHub Repositories
+## Backend Repository
 
-**Frontend:** https://github.com/mahimithareddyyy/EMS-Frontend-New
-
-**Backend:** https://github.com/mahimithareddyyy/EMS-Backend
+https://github.com/mahimithareddyyy/EMS-Backend
 
 ## Author
 
-**Mahimitha Reddy**
+Mahimitha Reddy
