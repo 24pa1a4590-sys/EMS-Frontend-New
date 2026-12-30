@@ -17,7 +17,7 @@ Backend API: https://ems-backend-33in.onrender.com
 
 ## Backend Repository
 
-https://github.com/venkat nikhil/EMS-Backend
+https://github.com/24pa1a4590-sys/EMS-Backend
 
 ## Author
-P. Venkat Nikhil
+Venkat Nikhil
